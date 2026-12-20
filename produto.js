@@ -7,6 +7,10 @@ class Produto {
     constructor() {
         console.log("adicionado para o segundo commit.")
     }
+
+    getNome() {
+        return this.name;
+    }
 }
 
 const prod1 = new Produto('notebook', 2400);
