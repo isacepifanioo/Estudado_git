@@ -11,6 +11,10 @@ class Produto {
     getNome() {
         return this.name;
     }
+
+    getPrice() {
+        return this.price;
+    }
 }
 
 const prod1 = new Produto('notebook', 2400);
