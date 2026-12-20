@@ -10,4 +10,3 @@ class Produto {
 }
 
 const prod1 = new Produto('notebook', 2400);
-console.log("adicionado para test")
