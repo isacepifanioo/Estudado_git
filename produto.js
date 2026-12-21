@@ -47,3 +47,8 @@ const user1 = new User("Joao", 25, "111.111.111.11")
 user1.setProduct(prod1)
 user1.setProduct(prod2)
 user1.setProduct(prod3)
+
+
+function nadaAverSoTeste() {
+    console.log("Ola mundo")
+}
