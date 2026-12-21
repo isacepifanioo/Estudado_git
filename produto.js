@@ -26,3 +26,5 @@ class User {
 }
 
 const prod1 = new Produto('notebook', 2400);
+const user1 = new User()
+user1.setProduct(prod1)
