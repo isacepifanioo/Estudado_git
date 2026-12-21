@@ -17,4 +17,12 @@ class Produto {
     }
 }
 
+class User {
+    produtos = [];
+
+    setProduct(produto) {
+        this.produtos.push(produto)
+    }
+}
+
 const prod1 = new Produto('notebook', 2400);
