@@ -30,3 +30,5 @@ const prod2 = new Produto('celular', 1200);
 const prod3 = new Produto('fone', 150);
 const user1 = new User()
 user1.setProduct(prod1)
+user1.setProduct(prod2)
+user1.setProduct(prod3)
