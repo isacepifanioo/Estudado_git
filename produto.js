@@ -32,6 +32,12 @@ class User {
     setProduct(produto) {
         this.produtos.push(produto)
     }
+
+    showProduct() {
+        this.produtos.forEach(element => {
+            console.log(element)
+        });
+    }
 }
 
 const prod1 = new Produto('notebook', 2400);
