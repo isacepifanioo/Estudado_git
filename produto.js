@@ -1,7 +1,7 @@
 class Produto {
     id
     nome
-    price = 1200
+    price = 3000
     estoque
 
     constructor() {
@@ -14,6 +14,10 @@ class Produto {
 
     getPrice() {
         return this.price;
+    }
+
+    getEstoque() {
+        return this.estoque;
     }
 }
 
