@@ -21,6 +21,6 @@ class Produto {
     }
 }
 
-const prod1 = new Produto('alterado meu sajbsnapsn a', 2400);
+const prod1 = new Produto('Homem de ferror', 2400);
 const prod2 = new Produto('celular', 1200);
 const prod3 = new Produto('fone', 150);
