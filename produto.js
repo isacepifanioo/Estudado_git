@@ -44,7 +44,7 @@ class User {
     }
 }
 
-const prod1 = new Produto('notebook', 2400);
+const prod1 = new Produto('alterado meu sajbsnapsn a', 2400);
 const prod2 = new Produto('celular', 1200);
 const prod3 = new Produto('fone', 150);
 const user1 = new User("Joao", 25, "111.111.111.11")
