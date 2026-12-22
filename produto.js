@@ -15,6 +15,10 @@ class Produto {
     getPrice() {
         return this.price;
     }
+
+    getEstoque() {
+        return this.estoque;
+    }
 }
 
 class User {
