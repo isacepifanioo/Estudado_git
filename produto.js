@@ -1,7 +1,7 @@
 class Produto {
     id
     nome
-    price = 2000
+    price = 2800
     estoque
 
     constructor() {
