@@ -20,3 +20,4 @@ class User {
         });
     }
 }
+const user1 = new User("Joao", 25, "111.111.111.11")
